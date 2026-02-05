@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="login-container">
+        <form id="loginForm" novalidate>
+            <h2>Welcome Back</h2>
+            <p class="subtitle">Please enter your details</p>
+            
+            <div class="input-group">
+                <label for="email">Email or Username</label>
+                <input type="text" id="email" placeholder="Enter your email" required>
+                <span class="error-text" id="emailError"></span>
+            </div>
+
+            <div class="input-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="••••••••" required>
+                <span class="error-text" id="passwordError"></span>
+            </div>
+
+            <button type="submit" id="submitBtn">Sign In</button>
+            
+            <div id="messageBox" class="message-box"></div>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
